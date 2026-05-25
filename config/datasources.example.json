@@ -1,0 +1,53 @@
+[
+  {
+    "id": "mysql-001",
+    "name": "MySQL Primary",
+    "type": "mysql",
+    "host": "localhost",
+    "port": 3306,
+    "database": "ecommerce",
+    "username": "root",
+    "password": "password",
+    "options": {
+      "tables": ["users", "orders", "products", "categories"]
+    }
+  },
+  {
+    "id": "postgresql-001",
+    "name": "PostgreSQL Analytics",
+    "type": "postgresql",
+    "host": "localhost",
+    "port": 5432,
+    "database": "analytics",
+    "username": "postgres",
+    "password": "password",
+    "options": {
+      "tables": ["sales_data", "user_behavior", "metrics"]
+    }
+  },
+  {
+    "id": "mongodb-001",
+    "name": "MongoDB Document Store",
+    "type": "mongodb",
+    "host": "localhost",
+    "port": 27017,
+    "database": "userdata",
+    "username": "admin",
+    "password": "password",
+    "options": {
+      "tables": ["user_profiles", "activity_logs", "documents"]
+    }
+  },
+  {
+    "id": "elasticsearch-001",
+    "name": "Elasticsearch Search",
+    "type": "elasticsearch",
+    "host": "localhost",
+    "port": 9200,
+    "username": "elastic",
+    "password": "changeme",
+    "options": {
+      "tables": ["products_index", "orders_index", "logs_index"]
+    }
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "name": "federated-query-service",
+  "version": "1.0.0",
+  "description": "异构数据库联邦查询服务",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev src/index.ts",
+    "build": "tsc",
+    "lint": "eslint src/**/*.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "pg": "^8.11.3",
+    "mongodb": "^6.3.0",
+    "@elastic/elasticsearch": "^8.11.0",
+    "node-sql-parser": "^4.13.0",
+    "lru-cache": "^10.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "joi": "^17.11.0",
+    "uuid": "^9.0.1",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.5",
+    "@types/pg": "^8.10.9",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/uuid": "^9.0.7",
+    "typescript": "^5.3.3",
+    "ts-node-dev": "^2.0.0",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0"
+  },
+  "keywords": ["federated-query", "database", "mysql", "postgresql", "mongodb", "elasticsearch"],
+  "author": "",
+  "license": "MIT"
+}
